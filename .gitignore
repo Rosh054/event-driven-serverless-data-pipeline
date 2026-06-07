@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# SAM / AWS
+.aws-sam/
+samconfig.toml
+packaged.yaml
+
+# Local data
+data/*.csv
+data/*.jsonl
+!data/.gitkeep
+
+# IDE / OS
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
+
+# Results (keep template, ignore filled runs)
+results/*.json
+results/*.txt
+!results/metrics_template.md
