@@ -116,14 +116,18 @@ Resources:
             Bucket: !Ref UploadBucket
             Events: s3:ObjectCreated:*
             Filter:
-              Suffix: .csv
+              Rules:
+                - Name: suffix
+                  Value: .csv
         S3JsonlUpload:
           Type: S3
           Properties:
             Bucket: !Ref UploadBucket
             Events: s3:ObjectCreated:*
             Filter:
-              Suffix: .jsonl
+              Rules:
+                - Name: suffix
+                  Value: .jsonl
       Tags:
         Project: !Ref ProjectName
 

@@ -135,16 +135,20 @@ No wildcard admin policies. API Gateway invokes `read_lambda` via SAM-generated 
 
 ## Local testing
 
-No AWS account required for unit tests.
+No AWS account required for unit tests, SAM validation, or local builds.
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements-dev.txt
 pytest
+sam validate --lint
+sam build
 ```
 
 Tests cover CSV/JSONL parsing, validation, transformation, DynamoDB mapping, and handler behavior with **moto** mocks.
+
+**Recruiter verification:** see [docs/VERIFICATION.md](docs/VERIFICATION.md) and [results/cost_estimate_local.md](results/cost_estimate_local.md).
 
 ---
 

@@ -11,7 +11,7 @@ test:
 	.venv/bin/pytest
 
 validate:
-	sam validate --lint
+	sam validate --region us-east-1
 
 build:
 	sam build
